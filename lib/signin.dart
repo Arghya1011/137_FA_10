@@ -11,7 +11,7 @@ class SignInPage extends StatelessWidget {
       body: Container(
         decoration: const BoxDecoration(
           gradient: LinearGradient(
-            colors: [Colors.white, Color(0xFFB388EB)],
+            colors: [Colors.white, Colors.deepPurpleAccent],
             begin: Alignment.topCenter,
             end: Alignment.bottomCenter,
           ),
